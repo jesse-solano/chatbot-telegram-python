@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+conversacione/
+venv/
+__pycache__/
